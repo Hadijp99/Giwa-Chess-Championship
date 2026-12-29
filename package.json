@@ -1,0 +1,8 @@
+{
+  "name": "catur-giwa",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node --env-file=.env server.js", "test": "node test/chess.test.js" },
+  "dependencies": { "ethers": "6.13.4", "ws": "^8.18.0" }
+}

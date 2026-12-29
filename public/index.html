@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catur GIWA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>♞ Catur GIWA <small>testnet</small></h1>
+    <div><select id="wallets" hidden></select> <button id="connect">Connect Wallet</button></div>
+  </header>
+  <main>
+    <section class="play">
+      <div class="player" id="top">Lawan <b>--:--</b></div>
+      <div id="board"></div>
+      <div class="player" id="bottom">Anda <b>--:--</b></div>
+    </section>
+    <aside>
+      <div class="card">
+        <h2>Buat room</h2>
+        <label>Token <select id="token"></select></label>
+        <label>Taruhan <input id="stake" value="0.001" inputmode="decimal"></label>
+        <button id="create" disabled>Buat &amp; setor</button>
+        <p><small>Biaya platform 1% dari pot setiap game yang selesai.</small></p>
+      </div>
+      <div class="card">
+        <h2>Room</h2>
+        <label>ID room <input id="room" inputmode="numeric"></label>
+        <button id="open" disabled>Buka</button>
+        <p id="info">Belum ada room.</p>
+        <div class="row">
+          <button id="join" hidden>Gabung &amp; setor</button>
+          <button id="cancel" hidden>Batalkan room</button>
+          <button id="claim" hidden>Cairkan hasil</button>
+          <button id="refund" hidden>Refund kedaluwarsa</button>
+          <button id="draw" hidden>Tawar seri</button>
+          <button id="resign" hidden>Menyerah</button>
+        </div>
+      </div>
+      <p id="status" role="status">Sambungkan wallet untuk mulai.</p>
+    </aside>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
